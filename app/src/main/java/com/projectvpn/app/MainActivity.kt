@@ -84,6 +84,7 @@ fun ProjectVPN() {
                         .clickable { english = !english }
                         .padding(12.dp)
                 )
+}
 
             Spacer(Modifier.height(42.dp))
             Text(title, color = Muted, fontSize = 15.sp)
