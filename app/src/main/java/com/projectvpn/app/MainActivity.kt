@@ -84,8 +84,6 @@ fun ProjectVPN() {
                         .clickable { english = !english }
                         .padding(12.dp)
                 )
-15:56
-}
 
             Spacer(Modifier.height(42.dp))
             Text(title, color = Muted, fontSize = 15.sp)
@@ -185,8 +183,7 @@ fun ProjectVPN() {
                 if (english) "Premium protection. Simple connection."
                 else "Премиальная защита. Простое подключение.",
                 color = Muted, fontSize = 11.sp,
-15:56
-textAlign = TextAlign.Center
+                textAlign = TextAlign.Center
             )
             Spacer(Modifier.height(12.dp))
             Text("PROJECT VPN  •  v1.0", color = Muted, fontSize = 10.sp)
